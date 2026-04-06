@@ -47,6 +47,10 @@
 
 <hr>
 
+### 🧠 Proyectos Individuales
+
+* 🎧 **[Análisis de Comportamiento en Spotify (Streaming Analytics)](https://github.com/J0irAtz/spotify-data-analysis):** Proceso ETL y Análisis Exploratorio (EDA) utilizando datos reales en formato JSON para descubrir patrones de consumo, horas pico y retención de usuarios en la industria del entretenimiento.
+
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
