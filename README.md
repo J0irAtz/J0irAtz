@@ -37,7 +37,7 @@ Me especializo en la <b>transformación y visualización de datos</b> para encon
 
 <hr>
 
-### 🚀 Proyectos Destacados (TripleTen)
+### 🚀 Proyectos Destacados
 
 * 📉 **[Análisis de Retención y Predicción de Churn](https://github.com/J0irAtz/Portfolio-Data-Analysis/blob/main/Análisis%20de%20Retención%20y%20Predicción%20de%20Churn.ipynb)** *Análisis de datos para identificar patrones de abandono de clientes y modelos de predicción para mejorar la retención.*
 
