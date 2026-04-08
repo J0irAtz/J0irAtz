@@ -3,7 +3,7 @@
 <p align="center">📍 Toluca, México</p>
 
 <p align="center">
-  Egresado de <b>TripleTen</b>. Me especializo en la <b>transformación y visualización de datos</b> para encontrar historias y soluciones dentro de la información.
+Me especializo en la <b>transformación y visualización de datos</b> para encontrar historias y soluciones dentro de la información.
 </p>
 
 <p align="center">
