@@ -51,6 +51,8 @@ Me especializo en la <b>transformación y visualización de datos</b> para encon
 
 * 🎧 **[Análisis de Comportamiento en Spotify (Streaming Analytics)](https://github.com/J0irAtz/spotify-data-analysis):** Proceso ETL y Análisis Exploratorio (EDA) utilizando datos reales en formato JSON para descubrir patrones de consumo, horas pico y retención de usuarios en la industria del entretenimiento.
 
+* 🎬 **[Análisis de Datos de Netflix](https://github.com/J0irAtz/netflix-data-analisis):** Procesamiento de datos, limpieza de valores nulos, enriquecimiento con IMDb mediante `pd.merge()` y evaluación de géneros rentables.
+
 ### 📊 Estadísticas de GitHub
 
 <div align="center">
